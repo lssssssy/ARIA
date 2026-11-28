@@ -1,0 +1,43 @@
+{
+  "sample_id": "28406634_27",
+  "song_id": "28406634",
+  "line_index": 27,
+  "catalog_url": "https://music.163.com/song?id=28406634",
+  "song_title": "不许你注定一人",
+  "artist": "Dear Jane",
+  "time_origin": "track_start",
+  "time_unit": "milliseconds",
+  "char_start_times": [
+    233400,
+    233730,
+    234180,
+    234540,
+    234970,
+    235380,
+    235920,
+    236740,
+    236940,
+    237360,
+    237650,
+    238140,
+    238560,
+    239140
+  ],
+  "char_durations": [
+    330,
+    450,
+    360,
+    430,
+    410,
+    540,
+    820,
+    200,
+    420,
+    290,
+    490,
+    420,
+    580,
+    450
+  ],
+  "tone_timing_file": "test-line.tones.lrc"
+}

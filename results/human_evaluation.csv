@@ -1,0 +1,7 @@
+metric,DRA-TCLG,ToneCraft,SmBART,SongNet
+tone_melody,3.185,2.967,2.654,2.029
+rhythm,3.256,2.998,2.671,2.152
+cantonese_naturalness,3.233,3.167,2.710,2.077
+lyric_quality,3.279,3.054,2.756,2.202
+singability,3.167,3.015,2.627,2.027
+preference_votes,160,142,89,22

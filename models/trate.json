@@ -1,0 +1,51 @@
+{
+  "model": {
+    "hidden_dim": 192,
+    "transformer_layers": 5,
+    "nhead": 4,
+    "ffn_dim": 384,
+    "dropout": 0.1,
+    "max_position": 1024,
+    "contour_conv_channels": 96,
+    "gate_hidden_dim": 128,
+    "gate_use_residual_concat": true
+  },
+  "abs_feature_keys": [
+    "mean_log_f0",
+    "median_log_f0",
+    "std_log_f0",
+    "min_log_f0",
+    "max_log_f0",
+    "q25_log_f0",
+    "q75_log_f0",
+    "start_end_delta",
+    "voiced_ratio",
+    "duration",
+    "linear_slope",
+    "quadratic_coef",
+    "pitch_range",
+    "voiced_frame_count",
+    "valid_f0_mask",
+    "filled_f0_mask"
+  ],
+  "rel_feature_keys": [
+    "robust_z_median",
+    "zscore_median",
+    "percent_rank_median",
+    "prev_interval",
+    "next_interval",
+    "prev_higher_flag",
+    "next_higher_flag",
+    "local_peak_flag",
+    "local_valley_flag",
+    "absolute_position",
+    "normalized_position",
+    "final_lengthening_flag",
+    "relative_duration"
+  ],
+  "contour_length": 16,
+  "pair_offsets": [
+    1,
+    2
+  ]
+}
